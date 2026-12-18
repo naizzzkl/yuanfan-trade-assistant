@@ -1,0 +1,7 @@
+*
+!*.py
+!package*.json
+!web.jsx
+!web.css
+!index.html
+!requirements.txt

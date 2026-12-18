@@ -1,0 +1,218 @@
+{
+  "pairs": 30,
+  "rebuild_ms": 96.759,
+  "cached_ms": 25.296,
+  "reduction_pct": 73.9,
+  "samples": [
+    {
+      "question": "2026 年 11 月退款多少，多久到账？",
+      "rebuild": 97.276,
+      "rebuild_top": "R3",
+      "cached": 25.782,
+      "cached_top": "R3"
+    },
+    {
+      "question": "普通退款申请有什么条件？",
+      "cached": 20.007,
+      "cached_top": "R1",
+      "rebuild": 96.051,
+      "rebuild_top": "R1"
+    },
+    {
+      "question": "商品有质量问题需要什么证据？",
+      "rebuild": 85.283,
+      "rebuild_top": "R2",
+      "cached": 21.458,
+      "cached_top": "R2"
+    },
+    {
+      "question": "审核通过后多久能收到退款？",
+      "cached": 24.722,
+      "cached_top": "R3",
+      "rebuild": 87.195,
+      "rebuild_top": "R3"
+    },
+    {
+      "question": "退货运费谁出？",
+      "rebuild": 84.563,
+      "rebuild_top": "R4",
+      "cached": 20.329,
+      "cached_top": "R4"
+    },
+    {
+      "question": "2026年11月退款订单都符合条件吗",
+      "cached": 22.691,
+      "cached_top": "R1",
+      "rebuild": 88.951,
+      "rebuild_top": "R1"
+    },
+    {
+      "question": "包裹物流一直不更新，该怎么处理？",
+      "rebuild": 80.343,
+      "rebuild_top": "L1",
+      "cached": 23.36,
+      "cached_top": "L1"
+    },
+    {
+      "question": "预缴关税后又被收税怎么办？",
+      "cached": 23.723,
+      "cached_top": "L2",
+      "rebuild": 94.639,
+      "rebuild_top": "L2"
+    },
+    {
+      "question": "发货后还能修改地址吗",
+      "rebuild": 98.387,
+      "rebuild_top": "L3",
+      "cached": 25.495,
+      "cached_top": "L3"
+    },
+    {
+      "question": "显示签收但没收到包裹怎么办",
+      "cached": 23.778,
+      "cached_top": "L4",
+      "rebuild": 86.474,
+      "rebuild_top": "L4"
+    },
+    {
+      "question": "2026 年 11 月退款多少，多久到账？",
+      "rebuild": 88.865,
+      "rebuild_top": "R3",
+      "cached": 24.498,
+      "cached_top": "R3"
+    },
+    {
+      "question": "普通退款申请有什么条件？",
+      "cached": 22.019,
+      "cached_top": "R1",
+      "rebuild": 95.299,
+      "rebuild_top": "R1"
+    },
+    {
+      "question": "商品有质量问题需要什么证据？",
+      "rebuild": 97.858,
+      "rebuild_top": "R2",
+      "cached": 22.588,
+      "cached_top": "R2"
+    },
+    {
+      "question": "审核通过后多久能收到退款？",
+      "cached": 20.539,
+      "cached_top": "R3",
+      "rebuild": 90.205,
+      "rebuild_top": "R3"
+    },
+    {
+      "question": "退货运费谁出？",
+      "rebuild": 96.242,
+      "rebuild_top": "R4",
+      "cached": 20.268,
+      "cached_top": "R4"
+    },
+    {
+      "question": "2026年11月退款订单都符合条件吗",
+      "cached": 20.831,
+      "cached_top": "R1",
+      "rebuild": 89.21,
+      "rebuild_top": "R1"
+    },
+    {
+      "question": "包裹物流一直不更新，该怎么处理？",
+      "rebuild": 81.025,
+      "rebuild_top": "L1",
+      "cached": 25.097,
+      "cached_top": "L1"
+    },
+    {
+      "question": "预缴关税后又被收税怎么办？",
+      "cached": 28.835,
+      "cached_top": "L2",
+      "rebuild": 84.312,
+      "rebuild_top": "L2"
+    },
+    {
+      "question": "发货后还能修改地址吗",
+      "rebuild": 155.11,
+      "rebuild_top": "L3",
+      "cached": 44.146,
+      "cached_top": "L3"
+    },
+    {
+      "question": "显示签收但没收到包裹怎么办",
+      "cached": 44.934,
+      "cached_top": "L4",
+      "rebuild": 154.273,
+      "rebuild_top": "L4"
+    },
+    {
+      "question": "2026 年 11 月退款多少，多久到账？",
+      "rebuild": 162.003,
+      "rebuild_top": "R3",
+      "cached": 32.849,
+      "cached_top": "R3"
+    },
+    {
+      "question": "普通退款申请有什么条件？",
+      "cached": 31.861,
+      "cached_top": "R1",
+      "rebuild": 142.748,
+      "rebuild_top": "R1"
+    },
+    {
+      "question": "商品有质量问题需要什么证据？",
+      "rebuild": 141.21,
+      "rebuild_top": "R2",
+      "cached": 38.9,
+      "cached_top": "R2"
+    },
+    {
+      "question": "审核通过后多久能收到退款？",
+      "cached": 40.374,
+      "cached_top": "R3",
+      "rebuild": 141.908,
+      "rebuild_top": "R3"
+    },
+    {
+      "question": "退货运费谁出？",
+      "rebuild": 143.086,
+      "rebuild_top": "R4",
+      "cached": 44.591,
+      "cached_top": "R4"
+    },
+    {
+      "question": "2026年11月退款订单都符合条件吗",
+      "cached": 33.985,
+      "cached_top": "R1",
+      "rebuild": 155.476,
+      "rebuild_top": "R1"
+    },
+    {
+      "question": "包裹物流一直不更新，该怎么处理？",
+      "rebuild": 148.578,
+      "rebuild_top": "L1",
+      "cached": 30.307,
+      "cached_top": "L1"
+    },
+    {
+      "question": "预缴关税后又被收税怎么办？",
+      "cached": 29.699,
+      "cached_top": "L2",
+      "rebuild": 157.887,
+      "rebuild_top": "L2"
+    },
+    {
+      "question": "发货后还能修改地址吗",
+      "rebuild": 139.591,
+      "rebuild_top": "L3",
+      "cached": 29.558,
+      "cached_top": "L3"
+    },
+    {
+      "question": "显示签收但没收到包裹怎么办",
+      "cached": 29.366,
+      "cached_top": "L4",
+      "rebuild": 140.881,
+      "rebuild_top": "L4"
+    }
+  ]
+}
